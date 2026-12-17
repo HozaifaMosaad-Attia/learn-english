@@ -487,3 +487,9 @@ textarea:focus-visible {
     transform: none;
   }
 }
+
+#in {
+  display: inline-block;
+  outline: none;
+  margin: 10px 0;
+}
